@@ -1,7 +1,7 @@
 # evalparser
 
 Run-time evaluator of mathematical expressions stored in text columns, written in PL/pgSQL
-for PostgreSQL 12+ (tested on 16.15). Port of a Delphi `TExpressionParser`.
+for PostgreSQL 12+ (tested on 16.15). No compiled extension required.
 
 ## Install
 

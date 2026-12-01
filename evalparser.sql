@@ -1,7 +1,6 @@
 -- =====================================================================
 --  evalparser 1.0  --  run-time mathematical expression evaluator for
---  PostgreSQL (PL/pgSQL), ported from the Delphi TExpressionParser
---  (units ParseClass.pas / ParseExpr.pas).
+--  PostgreSQL, written in PL/pgSQL (no compiled extension required).
 --
 --  Pipeline:  ep_tokenize -> ep_compile (shunting-yard + checks)
 --             -> ep_fold (constant folding) -> ep_eval (RPN stack machine)
@@ -50,7 +49,6 @@ BEGIN
 END $$;
 
 -- Binary/unary operator precedence (higher binds tighter) and associativity.
--- Same ordering as the Delphi FillExpressList (where lower numbers bind tighter).
 CREATE OR REPLACE FUNCTION ep_prec(op text) RETURNS int
 LANGUAGE sql IMMUTABLE PARALLEL SAFE AS $$
   SELECT CASE op
@@ -67,7 +65,7 @@ $$;
 
 -- ---------------------------------------------------------------------
 -- 2. Real-valued power with odd-denominator roots of negative bases
---    (port of _Power / EFracao: continued-fraction approximation)
+--    (continued-fraction approximation of the exponent)
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION ep_power(a float8, b float8) RETURNS float8
 LANGUAGE plpgsql IMMUTABLE STRICT PARALLEL SAFE AS $$
@@ -212,7 +210,7 @@ BEGIN
 END $$;
 
 -- ---------------------------------------------------------------------
--- 4. Lexical analysis (port of ParseString/ReadWord)
+-- 4. Lexical analysis (single regular expression)
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION ep_tokenize(expr text) RETURNS ep_token[]
 LANGUAGE plpgsql IMMUTABLE STRICT PARALLEL SAFE AS $$
@@ -252,8 +250,8 @@ BEGIN
 END $$;
 
 -- ---------------------------------------------------------------------
--- 5. Syntax analysis: shunting-yard to postfix code (replaces MakeTree,
---    TExprCollection.Check and CheckArguments of the Delphi unit)
+-- 5. Syntax analysis: shunting-yard to postfix code, with syntax and
+--    arity checks
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION ep_compile(expr text) RETURNS ep_instr[]
 LANGUAGE plpgsql IMMUTABLE STRICT PARALLEL SAFE AS $$
@@ -389,7 +387,7 @@ BEGIN
 END $$;
 
 -- ---------------------------------------------------------------------
--- 6. Constant folding (port of RemoveConstants): every sub-expression
+-- 6. Constant folding: every sub-expression
 --    without variables is evaluated once at compile time.
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION ep_fold(code ep_instr[]) RETURNS ep_instr[]
@@ -430,7 +428,7 @@ BEGIN
 END $$;
 
 -- ---------------------------------------------------------------------
--- 7. Evaluation of postfix code on a value stack (port of EvaluateList)
+-- 7. Evaluation of postfix code on a value stack
 -- ---------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION evalparser_run(code ep_instr[], vars jsonb DEFAULT '{}')
 RETURNS float8 LANGUAGE plpgsql VOLATILE PARALLEL RESTRICTED AS $$
