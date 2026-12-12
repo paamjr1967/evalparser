@@ -1,0 +1,18 @@
+{
+ "rows": 100000,
+ "selected": 2805,
+ "seqscan_ms": 6429.7,
+ "index_build_ms": 3137.038,
+ "indexscan_ms": 3.888,
+ "plan_index": [
+  "Aggregate  (cost=8946.44..8946.45 rows=1 width=8)",
+  "  ->  Index Scan using bench_val on bench  (cost=0.29..8939.16 rows=2912 width=0)",
+  "        Index Cond: (evalparser_immutable(expression, '{a,b,c}'::text[], ARRAY[a, b, c]) > '9'::double precision)"
+ ],
+ "plan_filter_order": [
+  "Aggregate  (cost=1289.06..1289.07 rows=1 width=8)",
+  "  ->  Index Scan using bench_id_idx on bench  (cost=0.29..1288.25 rows=322 width=0)",
+  "        Index Cond: (id < 1000)",
+  "        Filter: (evalparser_run(code, jsonb_build_object('a', a, 'b', b, 'c', c)) > '0'::double precision)"
+ ]
+}

@@ -1,0 +1,34 @@
+[
+ {
+  "tables": 1,
+  "variables": 2,
+  "join_native": 4.81,
+  "run_build": 407.433,
+  "run_rowcat": 413.936,
+  "run_arrays": 244.556
+ },
+ {
+  "tables": 2,
+  "variables": 4,
+  "join_native": 28.208,
+  "run_build": 790.086,
+  "run_rowcat": 874.344,
+  "run_arrays": 471.183
+ },
+ {
+  "tables": 3,
+  "variables": 6,
+  "join_native": 62.836,
+  "run_build": 1174.997,
+  "run_rowcat": 1362.152,
+  "run_arrays": 707.759
+ },
+ {
+  "tables": 4,
+  "variables": 8,
+  "join_native": 98.215,
+  "run_build": 1581.341,
+  "run_rowcat": 1874.072,
+  "run_arrays": 949.799
+ }
+]

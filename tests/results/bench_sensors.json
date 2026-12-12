@@ -1,0 +1,19 @@
+{
+ "sensors": 2000,
+ "readings": 1000000,
+ "join_only_ms": 84.816,
+ "evaluate_ms": 11811.299,
+ "evaluate_group_ms": 12147.87,
+ "evaluate_store_ms": 12235.801,
+ "compile_2000_ms": 189.881,
+ "checked": 2000,
+ "max_rel_error_vs_python": 0.0,
+ "families": [
+  "0|333|0.0055 + 1.2696*raw + offset_value",
+  "1|334|0.0004 + 0.8928*raw + 0.09439*raw^2 + offset_value",
+  "2|334|(0.0048 + 0.9152*raw + 0.03575*raw^2 + 0.002360*raw^3)*(1 + 0.001929*(temp - 20)) + offset_value",
+  "3|333|0.0010*exp(0.2867*raw) + 0.9125 + offset_value",
+  "4|333|1/(0.001129148 + 0.000234125*ln(1000*raw) + 0.0000000876741*ln(1000*raw)^3) - 273.15 + offset_value",
+  "5|333|if(raw < 2.007, 1.8228*raw, 1.1144*2.585 + 0.0843*(raw - 2.708)) + offset_value"
+ ]
+}

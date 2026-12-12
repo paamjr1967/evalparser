@@ -1,0 +1,37 @@
+[
+ {
+  "n": 100,
+  "native": 0.572,
+  "build_array": 0.539,
+  "evalparser": 5.061,
+  "reldiff": 0.0
+ },
+ {
+  "n": 1000,
+  "native": 0.728,
+  "build_array": 0.909,
+  "evalparser": 6.12,
+  "reldiff": 0.0
+ },
+ {
+  "n": 10000,
+  "native": 1.104,
+  "build_array": 4.094,
+  "evalparser": 17.394,
+  "reldiff": 1.6529037719463721e-15
+ },
+ {
+  "n": 100000,
+  "native": 4.892,
+  "build_array": 37.47,
+  "evalparser": 131.688,
+  "reldiff": 1.0315649946877074e-15
+ },
+ {
+  "n": 1000000,
+  "native": 44.325,
+  "build_array": 352.488,
+  "evalparser": 1264.073,
+  "reldiff": 1.1124929884815161e-14
+ }
+]

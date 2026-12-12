@@ -1,0 +1,65 @@
+[
+ {
+  "k": 1,
+  "native": 4.01,
+  "bind_build": 42.635,
+  "bind_row": 57.548,
+  "run_build": 228.619,
+  "run_row": 249.765,
+  "run_arrays": 147.23
+ },
+ {
+  "k": 2,
+  "native": 4.881,
+  "bind_build": 73.196,
+  "bind_row": 76.829,
+  "run_build": 406.552,
+  "run_row": 413.899,
+  "run_arrays": 245.051
+ },
+ {
+  "k": 4,
+  "native": 6.047,
+  "bind_build": 133.882,
+  "bind_row": 118.73,
+  "run_build": 730.029,
+  "run_row": 727.184,
+  "run_arrays": 430.979
+ },
+ {
+  "k": 8,
+  "native": 8.366,
+  "bind_build": 241.028,
+  "bind_row": 190.91,
+  "run_build": 1340.048,
+  "run_row": 1293.43,
+  "run_arrays": 763.668
+ },
+ {
+  "k": 16,
+  "native": 14.108,
+  "bind_build": 466.847,
+  "bind_row": 346.02,
+  "run_build": 2606.388,
+  "run_row": 2630.391,
+  "run_arrays": 1547.316
+ },
+ {
+  "k": 32,
+  "native": 26.756,
+  "bind_build": 931.674,
+  "bind_row": 659.215,
+  "run_build": 5300.732,
+  "run_row": 5095.398,
+  "run_arrays": 3347.844
+ },
+ {
+  "k": 64,
+  "native": 54.851,
+  "bind_build": 2151.521,
+  "bind_row": 1238.16,
+  "run_build": 10859.55,
+  "run_row": 10039.032,
+  "run_arrays": 7776.768
+ }
+]

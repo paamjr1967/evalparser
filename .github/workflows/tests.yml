@@ -1,0 +1,32 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        postgres: ['12', '13', '14', '15', '16', '17']
+    services:
+      postgres:
+        image: postgres:${{ matrix.postgres }}
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      PGDATABASE: postgres
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: psql -X -v ON_ERROR_STOP=1 -f evalparser.sql
+      - name: Version
+        run: psql -X -At -c "SELECT version(), evalparser_version();"
+      - name: Examples
+        run: for f in examples/0*.sql; do psql -X -v ON_ERROR_STOP=1 -f "$f" > /dev/null; done
+      - name: Test suites
+        run: python3 tests/run_tests.py

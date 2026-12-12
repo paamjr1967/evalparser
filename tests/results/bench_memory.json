@@ -1,0 +1,32 @@
+{
+ "idle": {
+  "hwm_before_kB": 15844,
+  "hwm_after_kB": 15852,
+  "rss_after_kB": 15852,
+  "contexts_after_bytes": 1322152
+ },
+ "native": {
+  "hwm_before_kB": 15944,
+  "hwm_after_kB": 37456,
+  "rss_after_kB": 37456,
+  "contexts_after_bytes": 1387688
+ },
+ "precompiled": {
+  "hwm_before_kB": 15944,
+  "hwm_after_kB": 42824,
+  "rss_after_kB": 42824,
+  "contexts_after_bytes": 2724768
+ },
+ "per_row": {
+  "hwm_before_kB": 15944,
+  "hwm_after_kB": 45424,
+  "rss_after_kB": 45424,
+  "contexts_after_bytes": 4137216
+ },
+ "array_1e6": {
+  "hwm_before_kB": 15944,
+  "hwm_after_kB": 429172,
+  "rss_after_kB": 343508,
+  "contexts_after_bytes": 3384576
+ }
+}

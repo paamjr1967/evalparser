@@ -1,0 +1,86 @@
+[
+ {
+  "mode": "precompiled",
+  "clients": 1,
+  "tps": 136.606921,
+  "rows_per_s": 136606.921,
+  "latency_ms": 7.32
+ },
+ {
+  "mode": "precompiled",
+  "clients": 2,
+  "tps": 273.705069,
+  "rows_per_s": 273705.06899999996,
+  "latency_ms": 7.307
+ },
+ {
+  "mode": "precompiled",
+  "clients": 4,
+  "tps": 274.20771,
+  "rows_per_s": 274207.71,
+  "latency_ms": 14.587
+ },
+ {
+  "mode": "precompiled",
+  "clients": 8,
+  "tps": 275.76318,
+  "rows_per_s": 275763.18,
+  "latency_ms": 29.01
+ },
+ {
+  "mode": "per_row",
+  "clients": 1,
+  "tps": 15.857552,
+  "rows_per_s": 15857.552,
+  "latency_ms": 63.061
+ },
+ {
+  "mode": "per_row",
+  "clients": 2,
+  "tps": 31.138085,
+  "rows_per_s": 31138.085,
+  "latency_ms": 64.23
+ },
+ {
+  "mode": "per_row",
+  "clients": 4,
+  "tps": 30.829785,
+  "rows_per_s": 30829.785,
+  "latency_ms": 129.745
+ },
+ {
+  "mode": "per_row",
+  "clients": 8,
+  "tps": 30.040798,
+  "rows_per_s": 30040.798,
+  "latency_ms": 266.305
+ },
+ {
+  "mode": "native",
+  "clients": 1,
+  "tps": 2805.513948,
+  "rows_per_s": 2805513.948,
+  "latency_ms": 0.356
+ },
+ {
+  "mode": "native",
+  "clients": 2,
+  "tps": 6955.976266,
+  "rows_per_s": 6955976.266,
+  "latency_ms": 0.288
+ },
+ {
+  "mode": "native",
+  "clients": 4,
+  "tps": 6743.876626,
+  "rows_per_s": 6743876.626,
+  "latency_ms": 0.593
+ },
+ {
+  "mode": "native",
+  "clients": 8,
+  "tps": 6444.798951,
+  "rows_per_s": 6444798.950999999,
+  "latency_ms": 1.241
+ }
+]

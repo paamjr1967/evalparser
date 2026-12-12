@@ -1,0 +1,86 @@
+ id |  value   | moving_avg_3 | rank_by_value 
+----+----------+--------------+---------------
+  1 |   5.3177 |       5.3177 |             2
+  2 |  -0.3086 |       2.5046 |            10
+  3 |   4.6927 |       3.2339 |             3
+  4 |   6.1800 |       3.5214 |             1
+  5 |   1.0246 |       3.9658 |             7
+  6 |   0.5550 |       2.5865 |             9
+  7 |   0.5891 |       0.7229 |             8
+  8 |   3.1326 |       1.4256 |             5
+  9 | -47.9978 |     -14.7587 |            11
+ 10 |   2.2409 |     -14.2081 |             6
+ 11 |   4.1663 |     -13.8635 |             4
+(11 rows)
+
+ k |         x          |         error          
+---+--------------------+------------------------
+ 0 |                  1 |    0.41421356237309515
+ 1 |                1.5 |    0.08578643762690485
+ 2 | 1.4166666666666667 |   0.002453104293571595
+ 3 | 1.4142156862745099 | 2.1239014147411694e-06
+ 4 | 1.4142135623746899 | 1.5947243525715749e-12
+ 5 | 1.4142135623730951 |                      0
+(6 rows)
+
+   material   | beams | max_utilisation 
+--------------+-------+-----------------
+ Glulam GL24h |     2 |           0.181
+ Steel S275   |     2 |           1.184
+(2 rows)
+
+     material      |  quantity   | total  
+-------------------+-------------+--------
+ Aluminium 6061-T6 | delta (mm)  |  2.241
+ Aluminium 6061-T6 | utilisation |  0.117
+ Aluminium 6061-T6 |             |  2.358
+ Glulam GL24h      | delta (mm)  |  6.316
+ Glulam GL24h      | utilisation |  0.320
+ Glulam GL24h      |             |  6.637
+ Steel S275        | delta (mm)  | 27.394
+ Steel S275        | utilisation |  1.233
+ Steel S275        |             | 28.626
+                   |             | 37.621
+(10 rows)
+
+     material      |  quantity   | n  
+-------------------+-------------+----
+ Aluminium 6061-T6 | delta (mm)  |  2
+ Aluminium 6061-T6 | utilisation |  2
+ Aluminium 6061-T6 |             |  4
+ Glulam GL24h      | delta (mm)  |  2
+ Glulam GL24h      | utilisation |  2
+ Glulam GL24h      |             |  4
+ Steel S275        | delta (mm)  |  2
+ Steel S275        | utilisation |  2
+ Steel S275        |             |  4
+                   | delta (mm)  |  6
+                   | utilisation |  6
+                   |             | 12
+(12 rows)
+
+ beam_id | delta  | limit_mm 
+---------+--------+----------
+       2 |  1.382 |       10
+       3 |  4.194 |       16
+       4 | 26.911 |       20
+       6 |  2.123 |       14
+(4 rows)
+
+ safe_beams | all_beams 
+------------+-----------
+          5 |         6
+(1 row)
+
+      expression      | value 
+----------------------+-------
+ x > 0                |      
+ x > 0 and y > 5      |     0
+ x > 0 or y > 1       |     1
+ not (x > 0)          |      
+ if(x > 0, 1, 2)      |     2
+ if(isnull(x), -1, x) |    -1
+ coalesce(x, 0) + y   |     2
+ max(x, y)            |     2
+(8 rows)
+

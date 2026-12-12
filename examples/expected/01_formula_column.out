@@ -1,0 +1,34 @@
+DROP TABLE
+CREATE TABLE
+INSERT 0 11
+ id |   value    |                      postfix_code                       
+----+------------+---------------------------------------------------------
+  1 |   5.317669 | field_a 2 field_b * + field_c sin/1 -
+  2 |  -0.308565 | field_a 52 / field_b * field_c cos/1 -
+  3 |   4.692720 | field_a ln/1 2 field_b * + field_c sin/1 -
+  4 |   6.180000 | field_a field_b + field_c +
+  5 |   1.024616 | field_a cos/1 2 field_b * + field_c sin/1 -
+  6 |   0.554996 | field_a arctan/1
+  7 |   0.589145 | field_c sin/1
+  8 |   3.132615 | field_a field_c sin/1 +
+  9 | -47.997765 | field_a 20 field_b * - field_c sin/1 -
+ 10 |   2.240915 | field_a 2.8765 field_b * + field_c sin/1 -
+ 11 |   4.166347 | field_a 2 field_b * field_c sin/1 - 4 * + field_a 7 * -
+(11 rows)
+
+UPDATE 11
+ id |   result   
+----+------------
+  1 |   5.317669
+  2 |  -0.308565
+  3 |   4.692720
+  4 |   6.180000
+  5 |   1.024616
+  6 |   0.554996
+  7 |   0.589145
+  8 |   3.132615
+  9 | -47.997765
+ 10 |   2.240915
+ 11 |   4.166347
+(11 rows)
+

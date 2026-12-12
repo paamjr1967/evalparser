@@ -1,0 +1,4098 @@
+{
+ "suite1": [
+  {
+   "category": "arithmetic",
+   "expr": "7+2",
+   "vars": {},
+   "expected": 9,
+   "got": "9",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "7-2",
+   "vars": {},
+   "expected": 5,
+   "got": "5",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "7*2",
+   "vars": {},
+   "expected": 14,
+   "got": "14",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "7/2",
+   "vars": {},
+   "expected": 3.5,
+   "got": "3.5",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "-3.5+1.25",
+   "vars": {},
+   "expected": -2.25,
+   "got": "-2.25",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "-3.5-1.25",
+   "vars": {},
+   "expected": -4.75,
+   "got": "-4.75",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "-3.5*1.25",
+   "vars": {},
+   "expected": -4.375,
+   "got": "-4.375",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "-3.5/1.25",
+   "vars": {},
+   "expected": -2.8,
+   "got": "-2.8",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "10000000000.0+3e-05",
+   "vars": {},
+   "expected": 10000000000.00003,
+   "got": "10000000000.00003",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "10000000000.0-3e-05",
+   "vars": {},
+   "expected": 9999999999.99997,
+   "got": "9999999999.99997",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "10000000000.0*3e-05",
+   "vars": {},
+   "expected": 300000.0,
+   "got": "300000",
+   "ok": true
+  },
+  {
+   "category": "arithmetic",
+   "expr": "10000000000.0/3e-05",
+   "vars": {},
+   "expected": 333333333333333.3,
+   "got": "333333333333333.3",
+   "ok": true
+  },
+  {
+   "category": "power",
+   "expr": "2^10",
+   "vars": {},
+   "expected": 1024,
+   "got": "1024",
+   "ok": true
+  },
+  {
+   "category": "power",
+   "expr": "2**10",
+   "vars": {},
+   "expected": 1024,
+   "got": "1024",
+   "ok": true
+  },
+  {
+   "category": "power",
+   "expr": "2^0.5",
+   "vars": {},
+   "expected": 1.4142135623730951,
+   "got": "1.4142135623730951",
+   "ok": true
+  },
+  {
+   "category": "power",
+   "expr": "9^-0.5",
+   "vars": {},
+   "expected": 0.3333333333333333,
+   "got": "0.3333333333333333",
+   "ok": true
+  },
+  {
+   "category": "power",
+   "expr": "0^0",
+   "vars": {},
+   "expected": 1.0,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "integer",
+   "expr": "7 div 2",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "integer",
+   "expr": "-7 div 2",
+   "vars": {},
+   "expected": -3,
+   "got": "-3",
+   "ok": true
+  },
+  {
+   "category": "integer",
+   "expr": "7.6 div 2",
+   "vars": {},
+   "expected": 4,
+   "got": "4",
+   "ok": true
+  },
+  {
+   "category": "integer",
+   "expr": "7 mod 3",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "integer",
+   "expr": "-7 mod 3",
+   "vars": {},
+   "expected": -1,
+   "got": "-1",
+   "ok": true
+  },
+  {
+   "category": "integer",
+   "expr": "mod(7,3)",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "integer",
+   "expr": "mod(-7.4,3)",
+   "vars": {},
+   "expected": -1,
+   "got": "-1",
+   "ok": true
+  },
+  {
+   "category": "postfix",
+   "expr": "5!",
+   "vars": {},
+   "expected": 120,
+   "got": "120",
+   "ok": true
+  },
+  {
+   "category": "postfix",
+   "expr": "0!",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "postfix",
+   "expr": "20!",
+   "vars": {},
+   "expected": 2.43290200817664e+18,
+   "got": "2.43290200817664e+18",
+   "ok": true
+  },
+  {
+   "category": "postfix",
+   "expr": "170!",
+   "vars": {},
+   "expected": 7.257415615307999e+306,
+   "got": "7.257415615307994e+306",
+   "ok": true
+  },
+  {
+   "category": "postfix",
+   "expr": "2.6!",
+   "vars": {},
+   "expected": 6,
+   "got": "6",
+   "ok": true
+  },
+  {
+   "category": "postfix",
+   "expr": "50%",
+   "vars": {},
+   "expected": 0.5,
+   "got": "0.5",
+   "ok": true
+  },
+  {
+   "category": "postfix",
+   "expr": "200*15%",
+   "vars": {},
+   "expected": 30.0,
+   "got": "30",
+   "ok": true
+  },
+  {
+   "category": "postfix",
+   "expr": "-5%",
+   "vars": {},
+   "expected": -0.05,
+   "got": "-0.05",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "3>2",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "2>3",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "2<3",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "3<2",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "2>=2",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "1>=2",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "2<=2",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "3<=2",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "2=2",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "2==3",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "2<>3",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "2!=2",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "comparison",
+   "expr": "0.1+0.2 = 0.3",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a and b",
+   "vars": {
+    "a": 0,
+    "b": 0
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a or b",
+   "vars": {
+    "a": 0,
+    "b": 0
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a && b",
+   "vars": {
+    "a": 0,
+    "b": 0
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a || b",
+   "vars": {
+    "a": 0,
+    "b": 0
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a xor b",
+   "vars": {
+    "a": 0,
+    "b": 0
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a and b",
+   "vars": {
+    "a": 0,
+    "b": 1
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a or b",
+   "vars": {
+    "a": 0,
+    "b": 1
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a && b",
+   "vars": {
+    "a": 0,
+    "b": 1
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a || b",
+   "vars": {
+    "a": 0,
+    "b": 1
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a xor b",
+   "vars": {
+    "a": 0,
+    "b": 1
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a and b",
+   "vars": {
+    "a": 0,
+    "b": null
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a or b",
+   "vars": {
+    "a": 0,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a && b",
+   "vars": {
+    "a": 0,
+    "b": null
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a || b",
+   "vars": {
+    "a": 0,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a xor b",
+   "vars": {
+    "a": 0,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "not a",
+   "vars": {
+    "a": 0
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "!a",
+   "vars": {
+    "a": 0
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a and b",
+   "vars": {
+    "a": 1,
+    "b": 0
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a or b",
+   "vars": {
+    "a": 1,
+    "b": 0
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a && b",
+   "vars": {
+    "a": 1,
+    "b": 0
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a || b",
+   "vars": {
+    "a": 1,
+    "b": 0
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a xor b",
+   "vars": {
+    "a": 1,
+    "b": 0
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a and b",
+   "vars": {
+    "a": 1,
+    "b": 1
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a or b",
+   "vars": {
+    "a": 1,
+    "b": 1
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a && b",
+   "vars": {
+    "a": 1,
+    "b": 1
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a || b",
+   "vars": {
+    "a": 1,
+    "b": 1
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a xor b",
+   "vars": {
+    "a": 1,
+    "b": 1
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a and b",
+   "vars": {
+    "a": 1,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a or b",
+   "vars": {
+    "a": 1,
+    "b": null
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a && b",
+   "vars": {
+    "a": 1,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a || b",
+   "vars": {
+    "a": 1,
+    "b": null
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a xor b",
+   "vars": {
+    "a": 1,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "not a",
+   "vars": {
+    "a": 1
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "!a",
+   "vars": {
+    "a": 1
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a and b",
+   "vars": {
+    "a": null,
+    "b": 0
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a or b",
+   "vars": {
+    "a": null,
+    "b": 0
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a && b",
+   "vars": {
+    "a": null,
+    "b": 0
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a || b",
+   "vars": {
+    "a": null,
+    "b": 0
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a xor b",
+   "vars": {
+    "a": null,
+    "b": 0
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a and b",
+   "vars": {
+    "a": null,
+    "b": 1
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a or b",
+   "vars": {
+    "a": null,
+    "b": 1
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a && b",
+   "vars": {
+    "a": null,
+    "b": 1
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a || b",
+   "vars": {
+    "a": null,
+    "b": 1
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a xor b",
+   "vars": {
+    "a": null,
+    "b": 1
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a and b",
+   "vars": {
+    "a": null,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a or b",
+   "vars": {
+    "a": null,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a && b",
+   "vars": {
+    "a": null,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a || b",
+   "vars": {
+    "a": null,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "a xor b",
+   "vars": {
+    "a": null,
+    "b": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "not a",
+   "vars": {
+    "a": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-kleene",
+   "expr": "!a",
+   "vars": {
+    "a": null
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "logic-mixed",
+   "expr": "2 and 3",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-mixed",
+   "expr": "0.5 or 0",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-mixed",
+   "expr": "-1 and 1",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-mixed",
+   "expr": "not 2",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "logic-mixed",
+   "expr": "3>2 and 1=1",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "logic-mixed",
+   "expr": "(2>1) + (3>1)",
+   "vars": {},
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "abs(-3)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "abs(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "abs(2.5)",
+   "vars": {},
+   "expected": 2.5,
+   "got": "2.5",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "fabs(-3.5)",
+   "vars": {},
+   "expected": 3.5,
+   "got": "3.5",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "fabs(4)",
+   "vars": {},
+   "expected": 4,
+   "got": "4",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "fabs(-0.0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sign(-3)",
+   "vars": {},
+   "expected": -1,
+   "got": "-1",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sign(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sign(9)",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sqr(3)",
+   "vars": {},
+   "expected": 9,
+   "got": "9",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sqr(-1.5)",
+   "vars": {},
+   "expected": 2.25,
+   "got": "2.25",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sqr(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sqrt(16)",
+   "vars": {},
+   "expected": 4,
+   "got": "4",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sqrt(2)",
+   "vars": {},
+   "expected": 1.4142135623730951,
+   "got": "1.4142135623730951",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sqrt(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sqrt(-1)",
+   "vars": {},
+   "expected": "ERRORsquare root of a negative",
+   "got": "ERROR: cannot take square root of a negative number",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "cbrt(27)",
+   "vars": {},
+   "expected": 3,
+   "got": "3.0000000000000004",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "cbrt(-27)",
+   "vars": {},
+   "expected": -3,
+   "got": "-3.0000000000000004",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "cbrt(2)",
+   "vars": {},
+   "expected": 1.2599210498948734,
+   "got": "1.2599210498948734",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "exp(0)",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "exp(1)",
+   "vars": {},
+   "expected": 2.718281828459045,
+   "got": "2.718281828459045",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "exp(-2)",
+   "vars": {},
+   "expected": 0.1353352832366127,
+   "got": "0.1353352832366127",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "exp(710)",
+   "vars": {},
+   "expected": "ERRORout of range",
+   "got": "ERROR: value out of range: overflow",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "ln(2.718281828459045)",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "ln(10)",
+   "vars": {},
+   "expected": 2.302585092994046,
+   "got": "2.302585092994046",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "ln(0)",
+   "vars": {},
+   "expected": "ERRORlogarithm of zero",
+   "got": "ERROR: cannot take logarithm of zero",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "ln(-1)",
+   "vars": {},
+   "expected": "ERRORlogarithm of a negative",
+   "got": "ERROR: cannot take logarithm of a negative number",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "log10(1000)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "log10(2)",
+   "vars": {},
+   "expected": 0.3010299956639812,
+   "got": "0.3010299956639812",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "log10(0.001)",
+   "vars": {},
+   "expected": -3,
+   "got": "-3",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "log2(8)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "log2(10)",
+   "vars": {},
+   "expected": 3.3219280948873626,
+   "got": "3.3219280948873626",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "log2(1)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "floor(-2.1)",
+   "vars": {},
+   "expected": -3,
+   "got": "-3",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "floor(2.9)",
+   "vars": {},
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "floor(5)",
+   "vars": {},
+   "expected": 5,
+   "got": "5",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "ceil(2.1)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "ceil(-2.9)",
+   "vars": {},
+   "expected": -2,
+   "got": "-2",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "ceil(5)",
+   "vars": {},
+   "expected": 5,
+   "got": "5",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "ceiling(-2.1)",
+   "vars": {},
+   "expected": -2,
+   "got": "-2",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "ceiling(0.2)",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "ceiling(3)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sin(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sin(0.5235987755982988)",
+   "vars": {},
+   "expected": 0.49999999999999994,
+   "got": "0.49999999999999994",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sin(1000000.0)",
+   "vars": {},
+   "expected": -0.34999350217129294,
+   "got": "-0.34999350217129294",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "cos(0)",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "cos(3.141592653589793)",
+   "vars": {},
+   "expected": -1,
+   "got": "-1",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "cos(2)",
+   "vars": {},
+   "expected": -0.4161468365471424,
+   "got": "-0.4161468365471424",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "tan(0.7853981633974483)",
+   "vars": {},
+   "expected": 0.9999999999999999,
+   "got": "0.9999999999999999",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "tan(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "tan(-1)",
+   "vars": {},
+   "expected": -1.5574077246549023,
+   "got": "-1.5574077246549023",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "asin(1)",
+   "vars": {},
+   "expected": 1.5707963267948966,
+   "got": "1.5707963267948966",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "asin(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "asin(2)",
+   "vars": {},
+   "expected": "ERRORout of range",
+   "got": "ERROR: input is out of range",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arcsin(0.5)",
+   "vars": {},
+   "expected": 0.5235987755982989,
+   "got": "0.5235987755982989",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arcsin(-1)",
+   "vars": {},
+   "expected": -1.5707963267948966,
+   "got": "-1.5707963267948966",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arcsin(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "acos(0)",
+   "vars": {},
+   "expected": 1.5707963267948966,
+   "got": "1.5707963267948966",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "acos(1)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "acos(-2)",
+   "vars": {},
+   "expected": "ERRORout of range",
+   "got": "ERROR: input is out of range",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arccos(-1)",
+   "vars": {},
+   "expected": 3.141592653589793,
+   "got": "3.141592653589793",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arccos(0.5)",
+   "vars": {},
+   "expected": 1.0471975511965979,
+   "got": "1.0471975511965979",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arccos(1)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "atan(1)",
+   "vars": {},
+   "expected": 0.7853981633974483,
+   "got": "0.7853981633974483",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "atan(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "atan(-1000000000.0)",
+   "vars": {},
+   "expected": -1.5707963257948967,
+   "got": "-1.5707963257948967",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arctan(1)",
+   "vars": {},
+   "expected": 0.7853981633974483,
+   "got": "0.7853981633974483",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arctan(2)",
+   "vars": {},
+   "expected": 1.1071487177940904,
+   "got": "1.1071487177940904",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arctan(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sinh(1)",
+   "vars": {},
+   "expected": 1.1752011936438014,
+   "got": "1.1752011936438014",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sinh(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "sinh(-2)",
+   "vars": {},
+   "expected": -3.626860407847019,
+   "got": "-3.626860407847019",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "cosh(1)",
+   "vars": {},
+   "expected": 1.5430806348152437,
+   "got": "1.5430806348152437",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "cosh(0)",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "cosh(-2)",
+   "vars": {},
+   "expected": 3.7621956910836314,
+   "got": "3.7621956910836314",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "tanh(1)",
+   "vars": {},
+   "expected": 0.7615941559557649,
+   "got": "0.7615941559557649",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "tanh(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "tanh(50)",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "asinh(1)",
+   "vars": {},
+   "expected": 0.881373587019543,
+   "got": "0.881373587019543",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "asinh(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "asinh(-3)",
+   "vars": {},
+   "expected": -1.8184464592320668,
+   "got": "-1.8184464592320668",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "acosh(2)",
+   "vars": {},
+   "expected": 1.3169578969248166,
+   "got": "1.3169578969248166",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "acosh(1)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "acosh(0.5)",
+   "vars": {},
+   "expected": "ERRORout of range",
+   "got": "ERROR: input is out of range",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "atanh(0.5)",
+   "vars": {},
+   "expected": 0.5493061443340548,
+   "got": "0.5493061443340548",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "atanh(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "atanh(2)",
+   "vars": {},
+   "expected": "ERRORout of range",
+   "got": "ERROR: input is out of range",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arcsinh(2)",
+   "vars": {},
+   "expected": 1.4436354751788103,
+   "got": "1.4436354751788103",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arcsinh(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arcsinh(-1)",
+   "vars": {},
+   "expected": -0.881373587019543,
+   "got": "-0.881373587019543",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arccosh(3)",
+   "vars": {},
+   "expected": 1.762747174039086,
+   "got": "1.762747174039086",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arccosh(1)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arccosh(10)",
+   "vars": {},
+   "expected": 2.993222846126381,
+   "got": "2.993222846126381",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arctanh(0.25)",
+   "vars": {},
+   "expected": 0.25541281188299536,
+   "got": "0.25541281188299536",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arctanh(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "arctanh(-0.5)",
+   "vars": {},
+   "expected": -0.5493061443340548,
+   "got": "-0.5493061443340548",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "radians(180)",
+   "vars": {},
+   "expected": 3.141592653589793,
+   "got": "3.141592653589793",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "radians(90)",
+   "vars": {},
+   "expected": 1.5707963267948966,
+   "got": "1.5707963267948966",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "radians(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "degtorad(180)",
+   "vars": {},
+   "expected": 3.141592653589793,
+   "got": "3.141592653589793",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "degtorad(45)",
+   "vars": {},
+   "expected": 0.7853981633974483,
+   "got": "0.7853981633974483",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "degtorad(-90)",
+   "vars": {},
+   "expected": -1.5707963267948966,
+   "got": "-1.5707963267948966",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "degrees(3.141592653589793)",
+   "vars": {},
+   "expected": 180,
+   "got": "180",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "degrees(1)",
+   "vars": {},
+   "expected": 57.29577951308232,
+   "got": "57.29577951308232",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "degrees(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "radtodeg(1.5707963267948966)",
+   "vars": {},
+   "expected": 90,
+   "got": "90",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "radtodeg(-3.141592653589793)",
+   "vars": {},
+   "expected": -180,
+   "got": "-180",
+   "ok": true
+  },
+  {
+   "category": "function",
+   "expr": "radtodeg(0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "log(100)",
+   "vars": {},
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "log(2,8)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "log(10,0.01)",
+   "vars": {},
+   "expected": -2,
+   "got": "-1.9999999999999996",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "logn(2,8)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "logn(3,81)",
+   "vars": {},
+   "expected": 4.0,
+   "got": "4",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "logn(10,1000)",
+   "vars": {},
+   "expected": 2.9999999999999996,
+   "got": "2.9999999999999996",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "pow(2,10)",
+   "vars": {},
+   "expected": 1024,
+   "got": "1024",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "pow(-8,1/3)",
+   "vars": {},
+   "expected": -2,
+   "got": "-2",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "power(2,0.5)",
+   "vars": {},
+   "expected": 1.4142135623730951,
+   "got": "1.4142135623730951",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "power(9,0.5)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "power(-2,3)",
+   "vars": {},
+   "expected": -8,
+   "got": "-8",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "intpower(3,4)",
+   "vars": {},
+   "expected": 81,
+   "got": "81",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "intpower(2,-2)",
+   "vars": {},
+   "expected": 0.25,
+   "got": "0.25",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "intpower(-2,3)",
+   "vars": {},
+   "expected": -8,
+   "got": "-8",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "hypot(3,4)",
+   "vars": {},
+   "expected": 5,
+   "got": "5",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "hypot(1e200,1e200)",
+   "vars": {},
+   "expected": 1.414213562373095e+200,
+   "got": "1.414213562373095e+200",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "hypot(0,0)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "atan2(1,1)",
+   "vars": {},
+   "expected": 0.7853981633974483,
+   "got": "0.7853981633974483",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "atan2(1,-1)",
+   "vars": {},
+   "expected": 2.356194490192345,
+   "got": "2.356194490192345",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "arctan2(-1,0)",
+   "vars": {},
+   "expected": -1.5707963267948966,
+   "got": "-1.5707963267948966",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "round(2.5)",
+   "vars": {},
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "round(3.5)",
+   "vars": {},
+   "expected": 4,
+   "got": "4",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "round(-2.5)",
+   "vars": {},
+   "expected": -2,
+   "got": "-2",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "round(2.567,2)",
+   "vars": {},
+   "expected": 2.57,
+   "got": "2.57",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "round(1234.5,-2)",
+   "vars": {},
+   "expected": 1200,
+   "got": "1200",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "trunc(2.567,2)",
+   "vars": {},
+   "expected": 2.56,
+   "got": "2.56",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "trunc(-2.7)",
+   "vars": {},
+   "expected": -2,
+   "got": "-2",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "truncate(-2.567,1)",
+   "vars": {},
+   "expected": -2.5,
+   "got": "-2.5",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "truncate(9.99)",
+   "vars": {},
+   "expected": 9,
+   "got": "9",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "pi",
+   "vars": {},
+   "expected": 3.141592653589793,
+   "got": "3.141592653589793",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "pi()",
+   "vars": {},
+   "expected": 3.141592653589793,
+   "got": "3.141592653589793",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "e",
+   "vars": {},
+   "expected": 2.718281828459045,
+   "got": "2.718281828459045",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "2*pi()",
+   "vars": {},
+   "expected": 6.283185307179586,
+   "got": "6.283185307179586",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "if(1,10,20)",
+   "vars": {},
+   "expected": 10,
+   "got": "10",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "if(0,10,20)",
+   "vars": {},
+   "expected": 20,
+   "got": "20",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "if(2>1, 3, 1/0)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "min(3,1,2)",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "max(3,1,2)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "min(5)",
+   "vars": {},
+   "expected": 5,
+   "got": "5",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "sum(1,2,3)",
+   "vars": {},
+   "expected": 6,
+   "got": "6",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "avg(1,2,3)",
+   "vars": {},
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "mean(2,4)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "count(1,2,3)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "stddev(2,4,4,4,5,5,7,9)",
+   "vars": {},
+   "expected": 2.138089935299395,
+   "got": "2.138089935299395",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "stdev(1,2,3,4)",
+   "vars": {},
+   "expected": 1.2909944487358056,
+   "got": "1.2909944487358056",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "variance(2,4,4,4,5,5,7,9)",
+   "vars": {},
+   "expected": 4.571428571428571,
+   "got": "4.571428571428571",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "var(1,2,3,4)",
+   "vars": {},
+   "expected": 1.6666666666666667,
+   "got": "1.6666666666666667",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "isnull(1)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "coalesce(3,4)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "isnull(x)",
+   "vars": {
+    "x": null
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "coalesce(x,y,7)",
+   "vars": {
+    "x": null,
+    "y": null
+   },
+   "expected": 7,
+   "got": "7",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "coalesce(x,y,7)",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "random",
+   "expr": "rand() >= 0 and rand() < 1",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "random",
+   "expr": "random() >= 0 and random() < 1",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "pow(9,0.5)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "trunc(3.99,1)",
+   "vars": {},
+   "expected": 3.9,
+   "got": "3.9",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "truncate(5.55,1)",
+   "vars": {},
+   "expected": 5.5,
+   "got": "5.5",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "truncate(-1.5)",
+   "vars": {},
+   "expected": -1,
+   "got": "-1",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "atan2(0,1)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "arctan2(1,1)",
+   "vars": {},
+   "expected": 0.7853981633974483,
+   "got": "0.7853981633974483",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "arctan2(0,-1)",
+   "vars": {},
+   "expected": 3.141592653589793,
+   "got": "3.141592653589793",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "mean(1,2,3,6)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "mean(5)",
+   "vars": {},
+   "expected": 5,
+   "got": "5",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "stdev(2,4)",
+   "vars": {},
+   "expected": 1.4142135623730951,
+   "got": "1.4142135623730951",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "stdev(1,1,1)",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "variance(1,3)",
+   "vars": {},
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "var(2,4)",
+   "vars": {},
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "var(1,1,4)",
+   "vars": {},
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "2**-1",
+   "vars": {},
+   "expected": 0.5,
+   "got": "0.5",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "(-2)**2",
+   "vars": {},
+   "expected": 4,
+   "got": "4",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "3==3",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "3 == 3.0",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "3<>4",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "3<>3",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "3!=4",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "4!=4",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "3<=4",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "function-n",
+   "expr": "-1 <= -2",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "random",
+   "expr": "floor(rand())",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "random",
+   "expr": "rand() <> rand()",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "random",
+   "expr": "floor(random())",
+   "vars": {},
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "random",
+   "expr": "random() <> random()",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "-2^2",
+   "vars": {
+    "x": 3
+   },
+   "expected": -4,
+   "got": "-4",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "(-2)^2",
+   "vars": {
+    "x": 3
+   },
+   "expected": 4,
+   "got": "4",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "2^-2",
+   "vars": {
+    "x": 3
+   },
+   "expected": 0.25,
+   "got": "0.25",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "2^3^2",
+   "vars": {
+    "x": 3
+   },
+   "expected": 512,
+   "got": "512",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "(2^3)^2",
+   "vars": {
+    "x": 3
+   },
+   "expected": 64,
+   "got": "64",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "-3!",
+   "vars": {
+    "x": 3
+   },
+   "expected": -6,
+   "got": "-6",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "3!^2",
+   "vars": {
+    "x": 3
+   },
+   "expected": 36,
+   "got": "36",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "2^3!",
+   "vars": {
+    "x": 3
+   },
+   "expected": 64,
+   "got": "64",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "50%^2",
+   "vars": {
+    "x": 3
+   },
+   "expected": 0.25,
+   "got": "0.25",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "2*-3",
+   "vars": {
+    "x": 3
+   },
+   "expected": -6,
+   "got": "-6",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "--3",
+   "vars": {
+    "x": 3
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "-(-3)",
+   "vars": {
+    "x": 3
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "+3",
+   "vars": {
+    "x": 3
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "10-4-3",
+   "vars": {
+    "x": 3
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "100/10/5",
+   "vars": {
+    "x": 3
+   },
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "2+3*4",
+   "vars": {
+    "x": 3
+   },
+   "expected": 14,
+   "got": "14",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "(2+3)*4",
+   "vars": {
+    "x": 3
+   },
+   "expected": 20,
+   "got": "20",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "1+2 > 2",
+   "vars": {
+    "x": 3
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "not 1 = 2",
+   "vars": {
+    "x": 3
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "2*3%",
+   "vars": {
+    "x": 3
+   },
+   "expected": 0.06,
+   "got": "0.06",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "-x^2",
+   "vars": {
+    "x": 3
+   },
+   "expected": -9,
+   "got": "-9",
+   "ok": true
+  },
+  {
+   "category": "precedence",
+   "expr": "x^-1",
+   "vars": {
+    "x": 3
+   },
+   "expected": 0.3333333333333333,
+   "got": "0.3333333333333333",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "x+1",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "sin(x)",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "x>0",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "-x",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "x!",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "if(x>0,1,2)",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "if(isnull(x),0,x)",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "coalesce(x,0)+1",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "max(x,3)",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "count(x,3)",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "if(1, 5, x)",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 5,
+   "got": "5",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "if(y>0, ln(y), ln(0))",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 0.6931471805599453,
+   "got": "0.6931471805599453",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "if(y<0, ln(0), y)",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "if(y>0, y, 1/0)",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "y > 0 and x > 0",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "y < 0 and x > 0",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "null-if",
+   "expr": "y > 0 or x > 0",
+   "vars": {
+    "x": null,
+    "y": 2
+   },
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "1.5e3",
+   "vars": {
+    "x": 3
+   },
+   "expected": 1500,
+   "got": "1500",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "1E3",
+   "vars": {
+    "x": 3
+   },
+   "expected": 1000,
+   "got": "1000",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "1e-3",
+   "vars": {
+    "x": 3
+   },
+   "expected": 0.001,
+   "got": "0.001",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "2.5E+2",
+   "vars": {
+    "x": 3
+   },
+   "expected": 250,
+   "got": "250",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": ".25",
+   "vars": {
+    "x": 3
+   },
+   "expected": 0.25,
+   "got": "0.25",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "5.",
+   "vars": {
+    "x": 3
+   },
+   "expected": 5,
+   "got": "5",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "$FF",
+   "vars": {
+    "x": 3
+   },
+   "expected": 255,
+   "got": "255",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "$ff+1",
+   "vars": {
+    "x": 3
+   },
+   "expected": 256,
+   "got": "256",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "\t1 +\n 2 ",
+   "vars": {
+    "x": 3
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "((((x))))",
+   "vars": {
+    "x": 3
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "x",
+   "vars": {
+    "x": 3
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "2 ** 3",
+   "vars": {
+    "x": 3
+   },
+   "expected": 8,
+   "got": "8",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "1.2.3",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORmissing operator",
+   "got": "ERROR: evalparser: missing operator before \".3\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "1e",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORmissing operator",
+   "got": "ERROR: evalparser: missing operator before \"e\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "1e+",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORmissing operator",
+   "got": "ERROR: evalparser: missing operator before \"e\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "1e5x",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORmissing operator",
+   "got": "ERROR: evalparser: missing operator before \"x\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "$",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORinvalid character",
+   "got": "ERROR: evalparser: invalid character \"$\" in \"$\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "$fg",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORmissing operator",
+   "got": "ERROR: evalparser: missing operator before \"g\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "2 \u2212 1",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORinvalid character",
+   "got": "ERROR: evalparser: invalid character \"\u2212\" in \"2 \u2212 1\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "2 \u00d7 3",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORinvalid character",
+   "got": "ERROR: evalparser: invalid character \"\u00d7\" in \"2 \u00d7 3\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "2 => 1",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORmissing operand",
+   "got": "ERROR: evalparser: missing operand before \">\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "1 << 2",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORmissing operand",
+   "got": "ERROR: evalparser: missing operand before \"<\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "x;",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORinvalid character",
+   "got": "ERROR: evalparser: invalid character \";\" in \"x;\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "'a'",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORinvalid character",
+   "got": "ERROR: evalparser: invalid character \"'\" in \"'a'\"",
+   "ok": true
+  },
+  {
+   "category": "tokenizer",
+   "expr": "$FFFFFFFFFFFFFF",
+   "vars": {
+    "x": 3
+   },
+   "expected": "ERRORtoo long",
+   "got": "ERROR: evalparser: hexadecimal constant $ffffffffffffff too long",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "1e308*10",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORoverflow",
+   "got": "ERROR: value out of range: overflow",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "1e-308/1e300",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORunderflow",
+   "got": "ERROR: value out of range: underflow",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "exp(-1000)",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORunderflow",
+   "got": "ERROR: value out of range: underflow",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "1e308+1e308",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORoverflow",
+   "got": "ERROR: value out of range: overflow",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "1/0",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORdivision by zero",
+   "got": "ERROR: division by zero",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "0/0",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORdivision by zero",
+   "got": "ERROR: division by zero",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "5 div 0",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORdivision by zero",
+   "got": "ERROR: division by zero",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "mod(5,0)",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORdivision by zero",
+   "got": "ERROR: division by zero",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "171!",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORoutside 0 .. 170",
+   "got": "ERROR: evalparser: factorial argument 171 outside 0 .. 170",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "(-1)!",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORoutside 0 .. 170",
+   "got": "ERROR: evalparser: factorial argument -1 outside 0 .. 170",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "1.7976931348623157e308",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": 1.7976931348623157e+308,
+   "got": "1.7976931348623157e+308",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "2.2250738585072014e-308",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": 2.2250738585072014e-308,
+   "got": "2.2250738585072014e-308",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "9007199254740993",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": 9007199254740992.0,
+   "got": "9.007199254740992e+15",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "tan(pi/2)",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": 1.633123935319537e+16,
+   "got": "1.633123935319537e+16",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "0^-1",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORzero raised to a negative",
+   "got": "ERROR: zero raised to a negative power is undefined",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "(-8)^(1/2)",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERROReven root",
+   "got": "ERROR: evalparser: even root of a negative number ((-8) ^ 0.5)",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "(-8)^sqrt(2)",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORno real value",
+   "got": "ERROR: evalparser: (-8) ^ 1.4142135623730951 has no real value (the exponent is not a fraction p/q with q <= 10000)",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "round(1.5,309)",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORoutside -308 .. 308",
+   "got": "ERROR: evalparser: number of digits 309 outside -308 .. 308",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "x+1",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORnon-finite",
+   "got": "ERROR: evalparser: non-finite value for variable \"x\"",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "y+1",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORnon-finite",
+   "got": "ERROR: evalparser: non-finite value for variable \"y\"",
+   "ok": true
+  },
+  {
+   "category": "boundary",
+   "expr": "z+1",
+   "vars": {
+    "x": "NaN",
+    "y": "Infinity",
+    "z": "-Infinity"
+   },
+   "expected": "ERRORnon-finite",
+   "got": "ERROR: evalparser: non-finite value for variable \"z\"",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "avg(a)",
+   "vars": {
+    "a": [
+     1,
+     null,
+     3
+    ]
+   },
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "count(a)",
+   "vars": {
+    "a": [
+     1,
+     null,
+     3
+    ]
+   },
+   "expected": 2,
+   "got": "2",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "count(a)",
+   "vars": {
+    "a": []
+   },
+   "expected": 0,
+   "got": "0",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "avg(a)",
+   "vars": {
+    "a": []
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "sum(a)",
+   "vars": {
+    "a": [
+     null,
+     null
+    ]
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "stddev(a)",
+   "vars": {
+    "a": [
+     5
+    ]
+   },
+   "expected": null,
+   "got": "NULL",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "min(a)",
+   "vars": {
+    "a": [
+     "2,5",
+     "1,5"
+    ]
+   },
+   "expected": 1.5,
+   "got": "1.5",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "max(a)-min(a)",
+   "vars": {
+    "a": [
+     5,
+     -1,
+     7
+    ]
+   },
+   "expected": 8,
+   "got": "8",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "avg(a)",
+   "vars": {
+    "a": 4
+   },
+   "expected": 4,
+   "got": "4",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "avg(a)+2*stddev(a)",
+   "vars": {
+    "a": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "expected": 5.081988897471611,
+   "got": "5.081988897471611",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "variance(a)",
+   "vars": {
+    "a": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "expected": 1.6666666666666667,
+   "got": "1.6666666666666667",
+   "ok": true
+  },
+  {
+   "category": "aggregate",
+   "expr": "sum(a)",
+   "vars": {
+    "a": [
+     1e+308,
+     1e+308
+    ]
+   },
+   "expected": "ERRORoverflow",
+   "got": "ERROR: value out of range: overflow",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "FieldA*2",
+   "vars": {
+    "fielda": 1.5
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "fielda*2",
+   "vars": {
+    "FieldA": 1.5
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "x+1",
+   "vars": {
+    "x": 1,
+    "X": 2
+   },
+   "expected": "ERRORdiffer only in letter case",
+   "got": "ERROR: evalparser: variable names differ only in letter case in {\"X\": 2, \"x\": 1}",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "_x + x_1 + select",
+   "vars": {
+    "_x": 1,
+    "x_1": 2,
+    "select": 3
+   },
+   "expected": 6,
+   "got": "6",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "e1 + pi2",
+   "vars": {
+    "e1": 1,
+    "pi2": 2
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "e*2",
+   "vars": {
+    "e": 10
+   },
+   "expected": 20,
+   "got": "20",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "e*2",
+   "vars": {},
+   "expected": 5.43656365691809,
+   "got": "5.43656365691809",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "pi()*1",
+   "vars": {
+    "pi": 3
+   },
+   "expected": 3.141592653589793,
+   "got": "3.141592653589793",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "pi*1",
+   "vars": {
+    "pi": 3
+   },
+   "expected": 3,
+   "got": "3",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "a+b",
+   "vars": {
+    "a": "2,5",
+    "b": 1
+   },
+   "expected": 3.5,
+   "got": "3.5",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "flag*10",
+   "vars": {
+    "flag": true
+   },
+   "expected": 10,
+   "got": "10",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "x+1",
+   "vars": {},
+   "expected": "ERRORunknown variable",
+   "got": "ERROR: evalparser: unknown variable \"x\"",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "sin + 1",
+   "vars": {
+    "sin": 1
+   },
+   "expected": "ERRORexpected after function",
+   "got": "ERROR: evalparser: \"(\" expected after function \"sin\"",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "a\u00e7\u00e3o + 1",
+   "vars": {
+    "a\u00e7\u00e3o": 1
+   },
+   "expected": "ERRORinvalid character",
+   "got": "ERROR: evalparser: invalid character \"\u00e7\" in \"a\u00e7\u00e3o + 1\"",
+   "ok": true
+  },
+  {
+   "category": "variables",
+   "expr": "a",
+   "vars": {
+    "a": "abc"
+   },
+   "expected": "ERRORinvalid input syntax",
+   "got": "ERROR: invalid input syntax for type double precision: \"abc\"",
+   "ok": true
+  },
+  {
+   "category": "limits",
+   "expr": "1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+...",
+   "vars": {},
+   "expected": 5000,
+   "got": "5000",
+   "ok": true
+  },
+  {
+   "category": "limits",
+   "expr": "1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+...",
+   "vars": {},
+   "expected": "ERRORlonger than 10000",
+   "got": "ERROR: evalparser: expression longer than 10000 characters (10001)",
+   "ok": true
+  },
+  {
+   "category": "limits",
+   "expr": "((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((...",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "limits",
+   "expr": "((((((((((((((((((((((((((((((((((((((((((((((((((((((((((((...",
+   "vars": {},
+   "expected": "ERRORdeeper than 256",
+   "got": "ERROR: evalparser: brackets nested deeper than 256",
+   "ok": true
+  },
+  {
+   "category": "limits",
+   "expr": "max(1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,...",
+   "vars": {},
+   "expected": 1,
+   "got": "1",
+   "ok": true
+  },
+  {
+   "category": "limits",
+   "expr": "max(1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,...",
+   "vars": {},
+   "expected": "ERRORexpects 1 to 64",
+   "got": "ERROR: evalparser: function \"max\" expects 1 to 64 arguments, got 65",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "2+",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORends with an operator",
+   "got": "ERROR: evalparser: expression ends with an operator",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "(2+3",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORunbalanced",
+   "got": "ERROR: evalparser: unbalanced parentheses",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "2+3)",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORunbalanced",
+   "got": "ERROR: evalparser: unbalanced parentheses",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "foo(2)",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORunknown function",
+   "got": "ERROR: evalparser: unknown function \"foo\"",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "sin(1,2)",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORexpects 1 to 1",
+   "got": "ERROR: evalparser: function \"sin\" expects 1 to 1 arguments, got 2",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "2 3",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORmissing operator",
+   "got": "ERROR: evalparser: missing operator before \"3\"",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "*3",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORmissing operand",
+   "got": "ERROR: evalparser: missing operand before \"*\"",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "()",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORmissing operand",
+   "got": "ERROR: evalparser: missing operand before \")\"",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "min()",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORexpects 1 to 64",
+   "got": "ERROR: evalparser: function \"min\" expects 1 to 64 arguments, got 0",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "1,2",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORoutside a function",
+   "got": "ERROR: evalparser: \",\" outside a function call",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORempty expression",
+   "got": "ERROR: evalparser: empty expression",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "x not y",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORcannot follow",
+   "got": "ERROR: evalparser: \"not\" cannot follow an operand",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "if(1,2)",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORexpects 3 to 3",
+   "got": "ERROR: evalparser: function \"if\" expects 3 to 3 arguments, got 2",
+   "ok": true
+  },
+  {
+   "category": "syntax",
+   "expr": "pi(1)",
+   "vars": {
+    "x": 1,
+    "y": 1
+   },
+   "expected": "ERRORexpects 0 to 0",
+   "got": "ERROR: evalparser: function \"pi\" expects 0 to 0 arguments, got 1",
+   "ok": true
+  }
+ ],
+ "categories": {
+  "arithmetic": [
+   12,
+   12
+  ],
+  "power": [
+   5,
+   5
+  ],
+  "integer": [
+   7,
+   7
+  ],
+  "postfix": [
+   8,
+   8
+  ],
+  "comparison": [
+   13,
+   13
+  ],
+  "logic-kleene": [
+   51,
+   51
+  ],
+  "logic-mixed": [
+   6,
+   6
+  ],
+  "function": [
+   108,
+   108
+  ],
+  "function-n": [
+   76,
+   76
+  ],
+  "random": [
+   6,
+   6
+  ],
+  "precedence": [
+   22,
+   22
+  ],
+  "null-if": [
+   17,
+   17
+  ],
+  "tokenizer": [
+   25,
+   25
+  ],
+  "boundary": [
+   21,
+   21
+  ],
+  "aggregate": [
+   12,
+   12
+  ],
+  "variables": [
+   15,
+   15
+  ],
+  "limits": [
+   6,
+   6
+  ],
+  "syntax": [
+   14,
+   14
+  ]
+ },
+ "coverage_functions": {
+  "abs": 3,
+  "fabs": 3,
+  "sign": 3,
+  "sqr": 3,
+  "sqrt": 5,
+  "cbrt": 3,
+  "exp": 5,
+  "ln": 6,
+  "log": 3,
+  "log10": 3,
+  "log2": 3,
+  "logn": 3,
+  "pow": 3,
+  "power": 3,
+  "intpower": 3,
+  "hypot": 3,
+  "round": 6,
+  "trunc": 3,
+  "truncate": 4,
+  "floor": 5,
+  "ceil": 3,
+  "ceiling": 3,
+  "sin": 5,
+  "cos": 3,
+  "tan": 4,
+  "asin": 3,
+  "acos": 3,
+  "atan": 3,
+  "atan2": 3,
+  "arcsin": 3,
+  "arccos": 3,
+  "arctan": 3,
+  "arctan2": 3,
+  "sinh": 3,
+  "cosh": 3,
+  "tanh": 3,
+  "asinh": 3,
+  "acosh": 3,
+  "atanh": 3,
+  "arcsinh": 3,
+  "arccosh": 3,
+  "arctanh": 3,
+  "degtorad": 3,
+  "radians": 3,
+  "radtodeg": 3,
+  "degrees": 3,
+  "mod": 3,
+  "pi": 4,
+  "rand": 3,
+  "random": 3,
+  "min": 5,
+  "max": 5,
+  "sum": 3,
+  "avg": 5,
+  "mean": 3,
+  "count": 4,
+  "stddev": 3,
+  "stdev": 3,
+  "variance": 3,
+  "var": 3,
+  "coalesce": 4,
+  "isnull": 3,
+  "if": 10
+ },
+ "coverage_operators": {
+  "+": 32,
+  "-": 74,
+  "*": 23,
+  "/": 12,
+  "^": 17,
+  "**": 4,
+  "div": 4,
+  "mod": 5,
+  "!": 17,
+  "%": 5,
+  "=": 19,
+  "==": 3,
+  "<>": 5,
+  "!=": 3,
+  "<": 16,
+  ">": 23,
+  "<=": 4,
+  ">=": 4,
+  "and": 16,
+  "or": 11,
+  "xor": 9,
+  "not": 6,
+  "&&": 9,
+  "||": 9
+ },
+ "negative_powers": {
+  "irrational": {
+   "n": 191,
+   "ok": 191,
+   "accepted": 0
+  },
+  "random-double": {
+   "n": 3000,
+   "ok": 3000,
+   "accepted": 0
+  },
+  "rational": {
+   "n": 2000,
+   "ok": 2000,
+   "accepted": 1647
+  },
+  "rational q>10000": {
+   "n": 3,
+   "ok": 3,
+   "accepted": 0
+  }
+ },
+ "random_reproducible": true
+}

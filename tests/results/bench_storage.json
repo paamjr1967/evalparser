@@ -1,0 +1,61 @@
+{
+ "per_formula": [
+  {
+   "expression": "a + 2.8765*b - sin(c)",
+   "text_bytes": "22",
+   "code_bytes": "304",
+   "instructions": "8"
+  },
+  {
+   "expression": "a + b + c",
+   "text_bytes": "10",
+   "code_bytes": "184",
+   "instructions": "5"
+  },
+  {
+   "expression": "a + sin(c)",
+   "text_bytes": "11",
+   "code_bytes": "160",
+   "instructions": "4"
+  },
+  {
+   "expression": "a - 20*b - sin(c)",
+   "text_bytes": "18",
+   "code_bytes": "304",
+   "instructions": "8"
+  },
+  {
+   "expression": "a/52*b - cos(c)",
+   "text_bytes": "16",
+   "code_bytes": "304",
+   "instructions": "8"
+  },
+  {
+   "expression": "arctan(a)",
+   "text_bytes": "10",
+   "code_bytes": "93",
+   "instructions": "2"
+  },
+  {
+   "expression": "cos(a) + 2*b - sin(c)",
+   "text_bytes": "22",
+   "code_bytes": "344",
+   "instructions": "9"
+  },
+  {
+   "expression": "ln(a) + 2*b - sin(c)",
+   "text_bytes": "21",
+   "code_bytes": "336",
+   "instructions": "9"
+  },
+  {
+   "expression": "sin(c)",
+   "text_bytes": "7",
+   "code_bytes": "93",
+   "instructions": "2"
+  }
+ ],
+ "table_with_code_bytes": 40058880,
+ "table_without_code_bytes": 8429568,
+ "rows": 100000
+}

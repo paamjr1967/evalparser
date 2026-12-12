@@ -1,0 +1,30 @@
+[
+ {
+  "columns": 3,
+  "native": 6.921,
+  "run_selective": 696.812,
+  "run_row": 716.945,
+  "run_arrays": 442.01
+ },
+ {
+  "columns": 10,
+  "native": 7.736,
+  "run_selective": 697.807,
+  "run_row": 900.944,
+  "run_arrays": 445.38
+ },
+ {
+  "columns": 50,
+  "native": 15.681,
+  "run_selective": 702.184,
+  "run_row": 1727.497,
+  "run_arrays": 451.146
+ },
+ {
+  "columns": 200,
+  "native": 43.765,
+  "run_selective": 740.985,
+  "run_row": 4559.318,
+  "run_arrays": 518.716
+ }
+]

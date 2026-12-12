@@ -1,0 +1,23 @@
+[
+ {
+  "workers": 0,
+  "planned": 0,
+  "immutable": 6767.188,
+  "volatile": 6821.08,
+  "immutable_arrays": 4479.481
+ },
+ {
+  "workers": 1,
+  "planned": 1,
+  "immutable": 3469.355,
+  "volatile": 7046.449,
+  "immutable_arrays": 2283.863
+ },
+ {
+  "workers": 2,
+  "planned": 2,
+  "immutable": 3520.888,
+  "volatile": 7067.304,
+  "immutable_arrays": 2325.798
+ }
+]

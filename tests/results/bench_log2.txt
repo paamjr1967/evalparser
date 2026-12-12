@@ -1,0 +1,48 @@
+environment {"server": ["PostgreSQL 16.15 (Ubuntu 16.15-0ubuntu0.24.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit", "128MB", "4MB", "8", "8"], "uname": ["Linux", "vm", "6.18.44-fc-v1607", "#1 SMP PREEMPT_DYNAMIC @0", "x86_64"], "cpu": "CPU(s):                                  2\nModel name:                              Intel(R) Xeon(R) Processor @ 2.30GHz\n"}
+{'k': 64, 'native': 54.851, 'bind_build': 2151.521, 'bind_row': 1238.16, 'run_build': 10859.55, 'run_row': 10039.032, 'run_arrays': 7776.768}
+variables [{"k": 1, "native": 4.01, "bind_build": 42.635, "bind_row": 57.548, "run_build": 228.619, "run_row": 249.765, "run_arrays": 147.23}, {"k": 2, "native": 4.881, "bind_build": 73.196, "bind_row": 76.829, "run_build": 406.552, "run_row": 413.899, "run_arrays": 245.051}, {"k": 4, "native": 6.047, "bind_build": 133.882, "bind_row": 118.73, "run_build": 730.029, "run_row": 727.184, "run_arrays": 430.979}, {"k": 8, "native": 8.366, "bind_build": 241.028, "bind_row": 190.91, "run_build": 1340.048, "run_row": 1293.43, "run_arrays": 763.668}, {"k": 16, "native": 14.108, "bind_build": 466.847, "bind_row":
+== variables done in 194 s
+{'tables': 1, 'variables': 2, 'join_native': 4.81, 'run_build': 407.433, 'run_rowcat': 413.936, 'run_arrays': 244.556}
+{'tables': 2, 'variables': 4, 'join_native': 28.208, 'run_build': 790.086, 'run_rowcat': 874.344, 'run_arrays': 471.183}
+{'tables': 3, 'variables': 6, 'join_native': 62.836, 'run_build': 1174.997, 'run_rowcat': 1362.152, 'run_arrays': 707.759}
+{'tables': 4, 'variables': 8, 'join_native': 98.215, 'run_build': 1581.341, 'run_rowcat': 1874.072, 'run_arrays': 949.799}
+joins [{"tables": 1, "variables": 2, "join_native": 4.81, "run_build": 407.433, "run_rowcat": 413.936, "run_arrays": 244.556}, {"tables": 2, "variables": 4, "join_native": 28.208, "run_build": 790.086, "run_rowcat": 874.344, "run_arrays": 471.183}, {"tables": 3, "variables": 6, "join_native": 62.836, "run_build": 1174.997, "run_rowcat": 1362.152, "run_arrays": 707.759}, {"tables": 4, "variables": 8, "join_native": 98.215, "run_build": 1581.341, "run_rowcat": 1874.072, "run_arrays": 949.799}]
+== joins done in 69 s
+{'columns': 3, 'native': 6.921, 'run_selective': 696.812, 'run_row': 716.945, 'run_arrays': 442.01}
+{'columns': 10, 'native': 7.736, 'run_selective': 697.807, 'run_row': 900.944, 'run_arrays': 445.38}
+{'columns': 50, 'native': 15.681, 'run_selective': 702.184, 'run_row': 1727.497, 'run_arrays': 451.146}
+{'columns': 200, 'native': 43.765, 'run_selective': 740.985, 'run_row': 4559.318, 'run_arrays': 518.716}
+wide [{"columns": 3, "native": 6.921, "run_selective": 696.812, "run_row": 716.945, "run_arrays": 442.01}, {"columns": 10, "native": 7.736, "run_selective": 697.807, "run_row": 900.944, "run_arrays": 445.38}, {"columns": 50, "native": 15.681, "run_selective": 702.184, "run_row": 1727.497, "run_arrays": 451.146}, {"columns": 200, "native": 43.765, "run_selective": 740.985, "run_row": 4559.318, "run_arrays": 518.716}]
+== wide done in 81 s
+{'n': 100, 'native': 0.572, 'build_array': 0.539, 'evalparser': 5.061, 'reldiff': 0.0}
+{'n': 1000, 'native': 0.728, 'build_array': 0.909, 'evalparser': 6.12, 'reldiff': 0.0}
+{'n': 10000, 'native': 1.104, 'build_array': 4.094, 'evalparser': 17.394, 'reldiff': 1.6529037719463721e-15}
+{'n': 100000, 'native': 4.892, 'build_array': 37.47, 'evalparser': 131.688, 'reldiff': 1.0315649946877074e-15}
+{'n': 1000000, 'native': 44.325, 'build_array': 352.488, 'evalparser': 1264.073, 'reldiff': 1.1124929884815161e-14}
+arrays [{"n": 100, "native": 0.572, "build_array": 0.539, "evalparser": 5.061, "reldiff": 0.0}, {"n": 1000, "native": 0.728, "build_array": 0.909, "evalparser": 6.12, "reldiff": 0.0}, {"n": 10000, "native": 1.104, "build_array": 4.094, "evalparser": 17.394, "reldiff": 1.6529037719463721e-15}, {"n": 100000, "native": 4.892, "build_array": 37.47, "evalparser": 131.688, "reldiff": 1.0315649946877074e-15}, {"n": 1000000, "native": 44.325, "build_array": 352.488, "evalparser": 1264.073, "reldiff": 1.1124929884815161e-14}]
+== arrays done in 13 s
+memory {"idle": {"hwm_before_kB": 15844, "hwm_after_kB": 15852, "rss_after_kB": 15852, "contexts_after_bytes": 1322152}, "native": {"hwm_before_kB": 15944, "hwm_after_kB": 37456, "rss_after_kB": 37456, "contexts_after_bytes": 1387688}, "precompiled": {"hwm_before_kB": 15944, "hwm_after_kB": 42824, "rss_after_kB": 42824, "contexts_after_bytes": 2724768}, "per_row": {"hwm_before_kB": 15944, "hwm_after_kB": 45424, "rss_after_kB": 45424, "contexts_after_bytes": 4137216}, "array_1e6": {"hwm_before_kB": 15944, "hwm_after_kB": 429172, "rss_after_kB": 343508, "contexts_after_bytes": 3384576}}
+== memory done in 127 s
+{'mode': 'precompiled', 'clients': 1, 'tps': 136.606921, 'rows_per_s': 136606.921, 'latency_ms': 7.32}
+{'mode': 'precompiled', 'clients': 2, 'tps': 273.705069, 'rows_per_s': 273705.06899999996, 'latency_ms': 7.307}
+{'mode': 'precompiled', 'clients': 4, 'tps': 274.20771, 'rows_per_s': 274207.71, 'latency_ms': 14.587}
+{'mode': 'precompiled', 'clients': 8, 'tps': 275.76318, 'rows_per_s': 275763.18, 'latency_ms': 29.01}
+{'mode': 'per_row', 'clients': 1, 'tps': 15.857552, 'rows_per_s': 15857.552, 'latency_ms': 63.061}
+{'mode': 'per_row', 'clients': 2, 'tps': 31.138085, 'rows_per_s': 31138.085, 'latency_ms': 64.23}
+{'mode': 'per_row', 'clients': 4, 'tps': 30.829785, 'rows_per_s': 30829.785, 'latency_ms': 129.745}
+{'mode': 'per_row', 'clients': 8, 'tps': 30.040798, 'rows_per_s': 30040.798, 'latency_ms': 266.305}
+{'mode': 'native', 'clients': 1, 'tps': 2805.513948, 'rows_per_s': 2805513.948, 'latency_ms': 0.356}
+{'mode': 'native', 'clients': 2, 'tps': 6955.976266, 'rows_per_s': 6955976.266, 'latency_ms': 0.288}
+{'mode': 'native', 'clients': 4, 'tps': 6743.876626, 'rows_per_s': 6743876.626, 'latency_ms': 0.593}
+{'mode': 'native', 'clients': 8, 'tps': 6444.798951, 'rows_per_s': 6444798.950999999, 'latency_ms': 1.241}
+concurrency [{"mode": "precompiled", "clients": 1, "tps": 136.606921, "rows_per_s": 136606.921, "latency_ms": 7.32}, {"mode": "precompiled", "clients": 2, "tps": 273.705069, "rows_per_s": 273705.06899999996, "latency_ms": 7.307}, {"mode": "precompiled", "clients": 4, "tps": 274.20771, "rows_per_s": 274207.71, "latency_ms": 14.587}, {"mode": "precompiled", "clients": 8, "tps": 275.76318, "rows_per_s": 275763.18, "latency_ms": 29.01}, {"mode": "per_row", "clients": 1, "tps": 15.857552, "rows_per_s": 15857.552, "latency_ms": 63.061}, {"mode": "per_row", "clients": 2, "tps": 31.138085, "rows_per_s": 31138.085
+== concurrency done in 186 s
+{'workers': 0, 'planned': 0, 'immutable': 6767.188, 'volatile': 6821.08, 'immutable_arrays': 4479.481}
+{'workers': 1, 'planned': 1, 'immutable': 3469.355, 'volatile': 7046.449, 'immutable_arrays': 2283.863}
+{'workers': 2, 'planned': 2, 'immutable': 3520.888, 'volatile': 7067.304, 'immutable_arrays': 2325.798}
+parallel [{"workers": 0, "planned": 0, "immutable": 6767.188, "volatile": 6821.08, "immutable_arrays": 4479.481}, {"workers": 1, "planned": 1, "immutable": 3469.355, "volatile": 7046.449, "immutable_arrays": 2283.863}, {"workers": 2, "planned": 2, "immutable": 3520.888, "volatile": 7067.304, "immutable_arrays": 2325.798}]
+== parallel done in 229 s
+storage {"per_formula": [{"expression": "a + 2.8765*b - sin(c)", "text_bytes": "22", "code_bytes": "304", "instructions": "8"}, {"expression": "a + b + c", "text_bytes": "10", "code_bytes": "184", "instructions": "5"}, {"expression": "a + sin(c)", "text_bytes": "11", "code_bytes": "160", "instructions": "4"}, {"expression": "a - 20*b - sin(c)", "text_bytes": "18", "code_bytes": "304", "instructions": "8"}, {"expression": "a/52*b - cos(c)", "text_bytes": "16", "code_bytes": "304", "instructions": "8"}, {"expression": "arctan(a)", "text_bytes": "10", "code_bytes": "93", "instructions": "2"}, {"expressio
+== storage done in 6 s
+ERROR:  relation "fu_code" already exists
+

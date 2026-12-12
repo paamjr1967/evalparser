@@ -1,0 +1,25 @@
+suite 1 (catalogue, semantics, boundaries): 424 / 424
+   arithmetic       12/12
+   power            5/5
+   integer          7/7
+   postfix          8/8
+   comparison       13/13
+   logic-kleene     51/51
+   logic-mixed      6/6
+   function         108/108
+   function-n       76/76
+   random           6/6
+   precedence       22/22
+   null-if          17/17
+   tokenizer        25/25
+   boundary         21/21
+   aggregate        12/12
+   variables        15/15
+   limits           6/6
+   syntax           14/14
+functions covered: 63 / 63  min cases 3
+operators covered: 24 / 24  min cases 3
+suite 2 (negative bases): {'irrational': {'n': 191, 'ok': 191, 'accepted': 0}, 'random-double': {'n': 3000, 'ok': 3000, 'accepted': 0}, 'rational': {'n': 2000, 'ok': 2000, 'accepted': 1647}, 'rational q>10000': {'n': 3, 'ok': 3, 'accepted': 0}}
+suite 3 (differential): 10000 expressions, 0 failures, 10000 bit-identical, max rel err 0.00e+00, mean length 99.1, max length 1734, functions used 41
+random(): reproducible with setseed = True ; compiled as random/0 5 *
+ALL PASSED
