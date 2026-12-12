@@ -720,3 +720,29 @@ LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE AS $$
                       THEN '/' || c.n ELSE '' END END, ' ' ORDER BY o)
   FROM unnest(ep_compile(expr)) WITH ORDINALITY AS c(k, s, v, n, o)
 $$;
+
+-- Schema-qualify every internal reference.  PostgreSQL 17 and later run
+-- maintenance operations (CREATE INDEX, REINDEX, ANALYZE, VACUUM, CLUSTER,
+-- REFRESH MATERIALIZED VIEW) with search_path = pg_catalog, pg_temp, so a
+-- function used in an index expression or a materialized view must not rely
+-- on search_path.  Qualifying the names at install time keeps the functions
+-- independent of search_path at no run-time cost.  Idempotent.
+DO $qualify$
+DECLARE
+  s   text := quote_ident(current_schema());
+  f   oid;
+  def text;
+  q   text;
+BEGIN
+  FOR f IN SELECT p.oid FROM pg_proc p
+           WHERE p.pronamespace = current_schema()::regnamespace
+             AND p.proname ~ '^(ep_|evalparser)'
+  LOOP
+    def := pg_get_functiondef(f);
+    q := regexp_replace(def, '(?<![.\w"])(ep_[a-z_]+|evalparser(_[a-z_]+)?)(\s*\()', s || '.\1\3', 'g');
+    q := regexp_replace(q, '(?<![.\w"])(ep_instr|ep_token)(?![\w"])', s || '.\1', 'g');
+    IF q <> def THEN
+      EXECUTE q;
+    END IF;
+  END LOOP;
+END $qualify$;

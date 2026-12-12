@@ -73,6 +73,15 @@ done
 Run the examples in order (3 and 5 use the tables of 1 and 2). The expected
 outputs were produced on PostgreSQL 16.15.
 
+## PostgreSQL 17 and later
+
+PostgreSQL 17 runs maintenance operations (`CREATE INDEX`, `REINDEX`, `ANALYZE`,
+`VACUUM`, `REFRESH MATERIALIZED VIEW`) with `search_path = pg_catalog, pg_temp`.
+The last step of `evalparser.sql` qualifies every internal reference with the
+schema of installation, so index expressions and materialized views that call
+evalparser work on every version. Reinstall after moving the functions to
+another schema.
+
 ## Tests
 
 Requires Python 3.9+ (standard library only) and `psql` on `PATH`; connection
